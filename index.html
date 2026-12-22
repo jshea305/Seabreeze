@@ -54,56 +54,59 @@
    
    <!-- Header Navigation -->
     
-       <header class="sticky top-0 z-40 bg-brand-dark/95 backdrop-blur-md border-b border-brand-surface/80 relative shadow-2xl transition-all">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-28 md:h-32 flex items-center justify-between relative z-10">
-            <a href="#" class="flex items-center gap-3 group">
-                <div class="bg-brand-surface/90 backdrop-blur-sm p-3 rounded-xl border border-brand-gold/40 group-hover:border-brand-gold transition-all shadow-lg">
-                    <i class="fa-solid font-black fa-dumpster-fire text-brand-gold text-2xl"></i>
-                </div>
-                <div>
-                    <div id="brand-title" class="font-heading font-black text-xl md:text-2xl tracking-tight text-white uppercase flex items-center gap-1 drop-shadow-md">
-                        SEABREEZE <span class="text-brand-gold">.</span>
-                    </div>
-                    <div id="brand-subtitle" class="text-[10px] sm:text-xs font-bold tracking-wider text-brand-gold uppercase drop-shadow-sm">Landscape Construction</div>
-                </div>
+       <header class="sticky top-0 z-40 bg-brand-dark/95 backdrop-blur-md border-b border-brand-surface/80 shadow-2xl transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 md:h-28 flex items-center justify-between gap-4">
+        
+        <!-- Logo -->
+        <a href="#" class="flex items-center shrink-0 group">
+            <img
+                src="SB.png"
+                alt="Seabreeze Landscape Construction"
+                class="h-14 md:h-20 w-auto object-contain drop-shadow-md transition-transform group-hover:scale-105"
+            />
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-8 font-semibold text-sm text-white drop-shadow-md">
+            <a href="#services" class="hover:text-brand-gold transition-colors">Services</a>
+            <a href="#projects" class="hover:text-brand-gold transition-colors">Before &amp; After</a>
+            <a href="#why-us" class="hover:text-brand-gold transition-colors">Why Choose Us</a>
+            <a href="reviews.html" class="hover:text-brand-gold transition-colors">Reviews</a>
+            <a href="#estimate" class="hover:text-brand-gold transition-colors">Free Estimate</a>
+        </nav>
+
+        <!-- Desktop Actions -->
+        <div class="hidden sm:flex items-center gap-3 shrink-0">
+            <a id="header-phone-link" href="tel:4018292058" class="flex items-center gap-2 bg-brand-surface/90 hover:bg-brand-surface border border-brand-gold/50 text-brand-gold px-4 py-2.5 rounded-lg font-bold text-sm transition-all shadow-lg backdrop-blur-sm">
+                <i class="fa-solid fa-phone text-xs"></i>
+                <span id="header-phone-text">(401) 829-2058</span>
             </a>
-            
-            <nav class="hidden lg:flex items-center gap-8 font-semibold text-sm text-white drop-shadow-md">
-                <a href="#services" class="hover:text-brand-gold transition-colors">Services</a>
-                <a href="#projects" class="hover:text-brand-gold transition-colors">Before & After</a>
-                <a href="#why-us" class="hover:text-brand-gold transition-colors">Why Choose Us</a>
-                <a href="reviews.html" class="hover:text-brand-gold transition-colors">Reviews</a>
-                <a href="#estimate" class="hover:text-brand-gold transition-colors">Free Estimate</a>
-            </nav>
-            
-            <div class="hidden sm:flex items-center gap-3">
-                <a id="header-phone-link" href="tel:4018292058" class="flex items-center gap-2 bg-brand-surface/90 hover:bg-brand-surface border border-brand-gold/50 text-brand-gold px-4 py-2.5 rounded-lg font-bold text-sm transition-all shadow-lg backdrop-blur-sm">
-                    <i class="fa-solid fa-phone text-xs"></i>
-                    <span id="header-phone-text">(401) 829-2058</span>
-                </a>
-                <a href="#estimate" class="bg-brand-accent hover:bg-brand-accentHover text-white px-5 py-2.5 rounded-lg font-bold text-sm transition-all shadow-lg border border-emerald-500/30">
-                    Get Free Quote
-                </a>
-            </div>
-            
-            <button id="menu-toggle" class="lg:hidden p-2 text-white hover:text-brand-gold focus:outline-none drop-shadow">
-                <i class="fa-solid fa-bars text-2xl"></i>
-            </button>
+            <a href="#estimate" class="bg-brand-accent hover:bg-brand-accentHover text-white px-5 py-2.5 rounded-lg font-bold text-sm transition-all shadow-lg border border-emerald-500/30">
+                Get Free Quote
+            </a>
         </div>
 
-        <div id="mobile-menu" class="hidden lg:hidden bg-brand-card/95 backdrop-blur-md border-b border-brand-surface px-4 pt-2 pb-6 space-y-3 relative z-10">
-            <a href="#services" class="block py-2 text-brand-lightText hover:text-brand-gold font-medium border-b border-brand-surface/50">Services</a>
-            <a href="#projects" class="block py-2 text-brand-lightText hover:text-brand-gold font-medium border-b border-brand-surface/50">Before & After Showcase</a>
-            <a href="#why-us" class="block py-2 text-brand-lightText hover:text-brand-gold font-medium border-b border-brand-surface/50">Why Choose Us</a>
-            <a href="reviews.html" class="block py-2 text-brand-lightText hover:text-brand-gold font-medium border-b border-brand-surface/50">Customer Reviews</a>
-            <a href="#estimate" class="block py-2 text-brand-lightText hover:text-brand-gold font-medium border-b border-brand-surface/50">Fast Estimate Form</a>
-            <div class="pt-2 flex flex-col gap-2">
-                <a id="mobile-phone-link" href="tel:4018292058" class="flex items-center justify-center gap-2 bg-brand-surface text-brand-gold border border-brand-gold/40 py-3 rounded-lg font-bold text-center">
-                    <i class="fa-solid fa-phone"></i> <span id="mobile-phone-text">Call/Text (401) 829-2058</span>
-                </a>
-            </div>
+        <!-- Mobile Menu Button -->
+        <button id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden p-2 text-white hover:text-brand-gold focus:outline-none drop-shadow">
+            <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-brand-card/95 backdrop-blur-md border-b border-brand-surface px-4 pt-2 pb-6 space-y-2">
+        <a href="#services" class="block py-2 text-brand-lightText hover:text-brand-gold font-medium border-b border-brand-surface/50">Services</a>
+        <a href="#projects" class="block py-2 text-brand-lightText hover:text-brand-gold font-medium border-b border-brand-surface/50">Before &amp; After Showcase</a>
+        <a href="#why-us" class="block py-2 text-brand-lightText hover:text-brand-gold font-medium border-b border-brand-surface/50">Why Choose Us</a>
+        <a href="reviews.html" class="block py-2 text-brand-lightText hover:text-brand-gold font-medium border-b border-brand-surface/50">Customer Reviews</a>
+        <a href="#estimate" class="block py-2 text-brand-lightText hover:text-brand-gold font-medium border-b border-brand-surface/50">Fast Estimate Form</a>
+        <div class="pt-3 flex flex-col gap-2">
+            <a id="mobile-phone-link" href="tel:4018292058" class="flex items-center justify-center gap-2 bg-brand-surface text-brand-gold border border-brand-gold/40 py-3 rounded-lg font-bold text-center">
+                <i class="fa-solid fa-phone"></i>
+                <span id="mobile-phone-text">Call/Text (401) 829-2058</span>
+            </a>
         </div>
-    </header>
+    </div>
+</header>
     
 
     <!-- Hero Section -->
